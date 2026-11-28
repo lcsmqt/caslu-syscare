@@ -4,7 +4,7 @@ import subprocess
 
 START, END = "<!-- UPDATES:START -->", "<!-- UPDATES:END -->"
 log = subprocess.run(
-    ["git", "log", "-n", "30", "--no-merges", "--date=short", "--pretty=%ad\x1f%s"],
+    ["git", "log", "--no-merges", "--date=short", "--pretty=%ad\x1f%s"],
     capture_output=True, text=True, encoding="utf-8", check=True).stdout.splitlines()
 rows = []
 for line in log:
@@ -13,7 +13,7 @@ for line in log:
         continue
     subject = subject.replace("<", "&lt;").replace("|", r"\|")
     rows.append(f"- `{date}` — {subject}")
-block = START + "\n" + "\n".join(rows[:10]) + "\n" + END
+block = START + "\n" + "\n".join(rows) + "\n" + END
 
 with open("README.md", encoding="utf-8") as f:
     text = f.read()
