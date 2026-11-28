@@ -87,3 +87,10 @@ Edite `src/syscare/core/knowledge.py` para incluir novos programas (regex, motiv
 ## Licença
 
 MIT — Copyright (c) 2026 Lucas Mesquita / Caslu Soluções.
+
+## Últimas atualizações
+
+<!-- UPDATES:START -->
+<!-- UPDATES:END -->
+
+_Esta lista é atualizada automaticamente a cada push na branch principal._
