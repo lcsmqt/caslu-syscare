@@ -91,6 +91,9 @@ MIT — Copyright (c) 2026 Lucas Mesquita / Caslu Soluções.
 ## Últimas atualizações
 
 <!-- UPDATES:START -->
+- `2026-11-28` — docs: README completo e atualização automática das últimas mudanças
+- `2026-10-02` — Instala bibliotecas de interface nos testes de Linux.
+- `2026-09-20` — Initial public release of Caslu SysCare.
 <!-- UPDATES:END -->
 
 _Esta lista é atualizada automaticamente a cada push na branch principal._
